@@ -1,0 +1,15 @@
+Source type: Email submission
+Date received: December 4, 2026 (4:24 PM PT)
+Contributor: Ron Mosher, K0PGE (Treasurer)
+Subject: SOARA Financials for the 2 Months Ended November 30, 2026
+Attachment: SOARA General Ledger FY 2026-2027 as of November 30 2026.xlsx (NOT saved in repo: full ledger is never committed; the "Financial Statement for Propagator" block has not yet been extracted, see README)
+
+Privacy redaction: email addresses and headers removed.
+
+--- Message body (verbatim) ---
+
+Directors,
+The financial statements for the two months ended November 30, 2026 are enclosed.  Member renewals were slightly lower than in the same two months last year.  Expenses were also slightly below the same period last year.  Both income and expenses were in line with expectations and net income ended at $5,177, about $256 below last year.
+During November, two additional CDs were purchased.  CDs now total $20,000 plus interest.  The plan is to continue to "ladder" the CDs to support a steady cash flow.  In addition to the CDs, the checking account has a balance of $10,307.
+Please let me know if you have any questions or comments.
+Ron  K0PGE
