@@ -4,9 +4,9 @@
 
 - [ ] President's Message received
 - [ ] Membership meeting preview received and verified
-- [ ] SOARA Saturday report received
+- [x] SOARA Saturday report received — Ed WA6ED, Nov 21 SES report and 7 photos, received 2026-12-06
 - [ ] Announcements and volunteer opportunities included
-- [x] Feature article(s) received — Temple Hill Activated (KN6HI / KO6CZG), wording approved by Ray 2026-11-09
+- [x] Feature article(s) received — Temple Hill Activated (KN6HI / KO6CZG), wording approved by Ray 2026-11-09; Stronger 18650 Battery Holder (WA6ED, PDF received 2026-12-06)
 - [ ] Recommended links received and tested; `recommended_links.py check` confirms none were previously recommended
 - [ ] Treasurer's report received and approved
 - [ ] This-month and next-month calendars verified
