@@ -1,17 +1,16 @@
-# Issue Workspace
+# December 2026
 
-Rename this folder from `_template` to the issue's `YYYY-MM`.
+Draft of The Propagator for publication Monday, December 14, 2026. Not published.
 
-Then:
+Assembled from the submissions already in this folder. `newsletter.md` is the source. `Propagator-2026-12.pdf` is the review file (16 pages, 978,690 bytes). `announcement-2026-12.txt` is the unsent member notice.
 
-1. Copy `../../templates/newsletter.md` here as `newsletter.md`.
-2. Copy `../../templates/production-checklist.md` here as `checklist.md`.
-3. Drop raw contributor material (email, docx, pdf, photos) in
-   `submissions/_inbox/` exactly as received.
-4. Normalize each raw item into a structured file in `submissions/`, preserving
-   the contributor's wording.
-5. Place publication-ready photos, charts, and graphics in `assets/`.
-6. Assemble and edit the issue in `newsletter.md`, then render with
-   `python ../../tools/build_pdf.py newsletter.md`.
+Placeholders, in bordered boxes in the PDF, are waiting on:
 
-See `docs/generation-guide.md` for the full procedure.
+- President's Message from Dale Tyler, W6EDT
+- January 25, 2027 meeting program and speaker
+- Holiday Party recap and pictures (the party was Friday, December 4, 2026)
+- Recommended Links
+
+The Treasurer's Report is typeset from Ron Mosher, K0PGE's marked "Financial Statement for Propagator" block only. It is not approved for publication. The full ledger workbook is not in this repo.
+
+See `checklist.md` for what was checked, what was left off, and what still needs Ray.
