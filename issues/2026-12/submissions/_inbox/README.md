@@ -39,3 +39,4 @@ inbox stays as the untouched record of what was received.
   - soara-saturday-ragchew-wa6ed-06.jpeg — Ragchew time
   - soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg — Greg, WE4BY, and Mark, KO6CZG
   All photos credited to Ed, WA6ED.
+- 2026-12-13: from-dale-w6edt-presidents-message-and-auction-list-email.txt — Dale Tyler, W6EDT (President), "President's Mesage and Auction List (Finally)" (received 5:24 PM PT, after the Dec 11 deadline; Dale asked that the items list be reformatted as needed, "maybe two columns?"). Attachments saved as from-dale-w6edt-presidents-message-1226.docx ("President's Message – December 2026") and from-dale-w6edt-online-auction-items-descriptions-january-2027.docx (leftover auction items for sale from the club; two-column table "Description" / "Pair with", 85 item rows plus one blank row, no prices or title in the document). Plain-text extracts saved next to each as .md (wording unchanged).
