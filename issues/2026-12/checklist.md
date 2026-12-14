@@ -1,17 +1,17 @@
 # December 2026 Production Checklist
 
-Draft assembled 2026-12-13 for publication Monday, December 14, 2026. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 16 pages, 978,690 bytes.
+Draft assembled 2026-12-13 and updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 880,983 bytes.
 
 ## Content
 
-- [ ] President's Message received — not in the inbox. A placeholder box is in the issue for Dale Tyler, W6EDT.
+- [x] President's Message received — Dale Tyler, W6EDT, December 13 .docx. Printed complete, including "iem" and both addresses. Not proofed. See his submission.
 - [ ] Membership meeting preview received and verified — no announcement arrived. The January 25, 2027 date, 6:30 PM, Murray Center, and 6:00 PM exams are in the section. The program and speaker are a placeholder.
 - [x] SOARA Saturday report received — Ed WA6ED, November 21 at Gilleran Park, 14 attendees, seven photos, and the December 19 announcement. Full text is in the issue.
-- [ ] Announcements and volunteer opportunities included — the Holiday Party recap and pictures are a placeholder. The party date (Friday, December 4, 2026) is in that box. Ed's December 19 announcement is in his report, not a separate club-news item.
+- [x] Announcements and volunteer opportunities included — Dale's January 2027 auction list is under Club News, in two columns, spellings unchanged, empty row dropped. The Holiday Party recap and pictures are still a placeholder. Ed's December 19 announcement is in his report.
 - [x] Feature article(s) received — Temple Hill Activated (KN6HI / KO6CZG), wording approved by Ray 2026-11-09. Stronger 18650 Battery Holder (WA6ED PDF, full text, original byline).
 - [ ] Recommended links received and tested; `recommended_links.py check` confirms none were previously recommended — none were submitted. The section is a placeholder. `recommended_links.py check` on 2026-12-13 reported no entries. Not registered.
 - [ ] Treasurer's report received and approved — the marked block is typeset and the figures tie. `approved_for_publication` stays false. This draft is not that sign-off. Needs Ray's approval before the section runs. No ledger spreadsheet is in the repo.
-- [ ] This-month and next-month calendars verified — rows are sourced (see `calendar.md`). Not re-checked against soara.org. December board meeting and December exams are left off. The January board meeting is Monday, February 1, 2027, outside these two months, and is not in the printed tables. Winter Field Day is not in the guide or prior issues and was not added.
+- [ ] This-month and next-month calendars verified — rows are sourced (see `calendar.md`). Not re-checked against soara.org. December board meeting and December exams are left off. The January board meeting is Monday, February 1, 2027, outside these two months, and is not in the printed tables. Winter Field Day, January 23–24 at Gilleran Park, no overnight operation, is now listed from Dale's message. No start time was in that message, so none was added.
 - [x] Evergreen club information reviewed against `shared/club-information.md` and set in the same form as the November issue. Not re-checked against soara.org for this draft.
 
 ## Editing and Fact Check
@@ -37,17 +37,17 @@ Draft assembled 2026-12-13 for publication Monday, December 14, 2026. Not publis
 - [ ] Published PDF archived in `reference/`
 - [ ] Next issue folder created
 
-`tools/compress_pdf.py` stopped at 1,650,238 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file: 16 pages, 978,690 bytes.
+Rebuilt 2026-12-14. `tools/compress_pdf.py` stopped at 1,662,177 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file: 18 pages, 880,983 bytes.
 
-## Draft notes (2026-12-13)
+## Draft notes (2026-12-14)
 
 ### In the issue
 
-- Upcoming events (December 2026 and January 2027)
-- President's Message placeholder (Dale Tyler, W6EDT)
+- Upcoming events (December 2026 and January 2027), including Winter Field Day
+- President's Message, Dale Tyler, W6EDT, full text from his December 13 .docx
 - Membership meeting facts for Monday, January 25, 2027, with the program and speaker as a placeholder
 - SOARA Saturday report, Ed Barnes, WA6ED, November 21, seven photos, December 19 announcement, and the 2027 wish list
-- Club news placeholder: Holiday Party recap and pictures (Friday, December 4, 2026)
+- Club news: SOARA Online Auction list for January 2027, from Dale, two columns. Holiday Party recap and pictures are still a placeholder (Friday, December 4, 2026)
 - Recommended Links placeholder
 - Feature: Temple Hill Activated, approved wording, four photos
 - Feature: Ed Barnes, WA6ED, "A Stronger 18650 Battery Holder, Designed from Photos and Calipers," full article, byline "Written by Claude Opus 5.5 | Prompted by Ed, WA6ED | December 2026," four figures
@@ -59,7 +59,7 @@ Draft assembled 2026-12-13 for publication Monday, December 14, 2026. Not publis
 - Mark's line "Posted to SOTA, first time this year so got credit!" It is not in the approved Temple Hill wording, and it was not added.
 - A callsign for the Alta Loma SSB contact. The approved wording says "a station in Alta Loma" and does not name the station. No callsign is in the source.
 - Ron's full ledger workbook, and the CD and checking figures in his email. Only the marked block is printed.
-- Winter Field Day. Not mentioned in the generation guide or in prior issues.
+- A start time for Winter Field Day. Dale gives the dates, Gilleran Park, and no overnight operation. He does not give a start time.
 - A December board meeting, December license exams, and a board meeting inside January. See `calendar.md`.
 - Recommended links were not registered. Nothing was copied to `reference/`. No January issue folder was created.
 

@@ -2,11 +2,12 @@
 
 Draft of The Propagator for publication Monday, December 14, 2026. Not published.
 
-Assembled from the submissions already in this folder. `newsletter.md` is the source. `Propagator-2026-12.pdf` is the review file (16 pages, 978,690 bytes). `announcement-2026-12.txt` is the unsent member notice.
+Assembled from the submissions already in this folder. `newsletter.md` is the source. `Propagator-2026-12.pdf` is the review file (18 pages, 880,983 bytes). `announcement-2026-12.txt` is the unsent member notice.
 
-Placeholders, in bordered boxes in the PDF, are waiting on:
+Dale Tyler, W6EDT's President's Message is in, complete, including his typos. His January 2027 auction list is under Club News, in two side-by-side columns. Winter Field Day (January 23–24, Gilleran Park, no overnight operation) is on the January calendar.
 
-- President's Message from Dale Tyler, W6EDT
+Placeholders, in bordered boxes in the PDF, are still waiting on:
+
 - January 25, 2027 meeting program and speaker
 - Holiday Party recap and pictures (the party was Friday, December 4, 2026)
 - Recommended Links

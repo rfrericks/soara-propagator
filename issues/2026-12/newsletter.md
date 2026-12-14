@@ -18,11 +18,12 @@ Treasurer's report is typeset from the marked block and is not approved. -->
 
 ## Upcoming SOARA Events
 
-<!-- Prepared from calendar.md on 2026-12-13. December board meeting and
+<!-- Prepared from calendar.md. December board meeting and
 December license exams are not listed: there is no December membership meeting.
 The January board meeting falls on Monday, February 1, 2027, outside these two
-months, and is not listed. Winter Field Day is not in the guide or prior issues
-and is not listed. No January program title was available. -->
+months, and is not listed. Winter Field Day is from Dale W6EDT's message:
+January 23–24, 2027, Gilleran Park, no overnight operation. No start time was
+given, so none was added. No January program title was available. -->
 
 ### This Month — December 2026
 
@@ -37,6 +38,7 @@ There is no December membership meeting. The Holiday Party was Friday, December 
 | Date | Time | Event | Location |
 |---|---|---|---|
 | Saturday, January 16 | 9:00 AM–noon | SOARA Elmer Saturday | Murray Center |
+| Saturday, January 23 – Sunday, January 24 | No overnight operation | Winter Field Day | Gilleran Park |
 | Monday, January 25 | 6:00 PM | Ham Radio License Exams | Murray Center |
 | Monday, January 25 | 6:30 PM | Membership Meeting | Murray Center |
 
@@ -47,7 +49,23 @@ The January membership meeting is Monday, January 25, the fourth Monday. In Janu
 
 ## President's Message
 
-<div class="placeholder">PLACEHOLDER: President's Message from Dale Tyler, W6EDT, not yet received</div>
+I want to wish each and everyone of you a Happy Holidays. However you celebrate, I hope you are able to enjoy a peaceful time with family and friends. Try to get on the air or inspire some of your family to get involved with amateur radio, especially the kids.
+
+Speaking of friends, we had another great SOARA Holiday Party on December 4 at the Mission Viejo Community Center. There were 40 attendees and we had live music from our own Kriss Larson and his friend Jim, who is also a ham. We gave out $600 in door prizes to six lucky winners. It was an evening of catching up with friends. If you were not able to attend, please consider coming in 2027.
+
+Last month, SOARA held a live auction for a number of items brought by members. SOARA also received a number of generous donations from Silent Keys’ estates and from a ham who was cleaning out his HF gear. In particular, the last group of items had some current production equipment from Elecraft and other manufacturers that had reserve prices on many of them. Many of these items remained unsold after auction, so you, the members of SOARA are going to get another chance to buy these items. A few years back, the Board adopted a Donated Equipment Policy which lays out how donated items are to be sold. The policy is designed to offer all SOARA members a fair way to bid on items they want at prices that are below what one might find on QRZ, QTH or eBay, while still making sure that SOARA gets reasonable value from the donated equipment to fund our operations, like our repeaters, Field Day, Summer Picnic and the Holiday Party. Also, the items are available for personal inspection and most were tested before bidding started at the auction, which makes them worth more than an iem at an online auction you have never seen or touched.
+
+Elsewhere in this issue of the Propagator, you will find a list of items that will be offered for sale. The item descriptions are approximate, but all transceivers and amplifiers were tested on all covered bands and they appeared to work. If you are really interested in seeing and/or testing any of these items before bidding starts, please contact me at w6edt@soara.org. There will be a reserve price on the high value items, so if you intend to bid, do your homework on what the item’s current selling value is and bid accordingly. If the items do not sell they will likely be listed on QRZ, eBay or other auction sites. Some items may also go to TRW. Everyone wants a great deal, but too good a deal is not fair to the club and other members.
+
+One note on bidding, once the bidding starts, which I anticipate will be in early January, each bidder will be notified if someone else bids higher on a specific item and you will be notified by email and have a chance to raise your bid. Each bid will be acknowledged by email, so if you don’t see a response, then check your Junk folder. Bidding on items will continue until there are no bids for 5 days for each item. At that point, the highest bidder will get the item if the reserve price is met. If the bid is below the reserve price, the buyer may still get the item if SOARA decides the offer is reasonable.
+
+I really hope that SOARA members are able to bid on and buy these items that were generously donated to SOARA. This is great opportunity to pick up some high quality ham gear at a very reasonable price and help SOARA at the same time.
+
+Also, Winter Field Day is January 23 at Gilleran Park. While the actual event is for the 23rd and 24th, we generally do not operate overnight. If you are interested in operating after about 4 p.m., please contact Greg we4by@soara.org. As usual, this will be a battery powered event with a very limited setup.
+
+73,
+
+Dale (W6EDT)
 
 ## Membership Meeting
 
@@ -132,6 +150,62 @@ Suggestions welcome, I will try to get a rough schedule for next month's article
 Ed, WA6ED
 
 ## Club News and Opportunities
+
+### SOARA Online Auction: Items for Sale (January 2027)
+
+**List provided by Dale Tyler, W6EDT**
+
+Bidding details are in the President's Message.
+
+<table class="auction-split">
+<colgroup><col style="width:34%"><col style="width:16%"><col style="width:34%"><col style="width:16%"></colgroup>
+<thead><tr><th>Description</th><th>Pair with</th><th>Description</th><th>Pair with</th></tr></thead>
+<tbody>
+<tr><td>Icom IC-7000 HF/6MVHF/UHF 100W</td><td></td><td>Buddipole 3P4S LifePO Battery pack 14.4V 7.5Ah</td><td>BuddiBatt</td></tr>
+<tr><td>Elecraft KX1 20M/40M CW 4W</td><td></td><td>Buddipole 2P4S LiFePO Battery Pack 14.4 5Ah</td><td>BuddiBatt</td></tr>
+<tr><td>Elecraft K2 80M-10M 10W</td><td></td><td>123  Systems Battery Balancer for Buddipole 4S Batteries</td><td>BuddiBatt</td></tr>
+<tr><td>MFJ-946 Versa Tuner</td><td>K2</td><td>Revo Electric Multi 4 Buddipole 3S/4S </td><td>BuddiBatt</td></tr>
+<tr><td>Elecraft KX3 160M-6M 10W, KP3 Panadapter</td><td></td><td>Palm Radio Code Cube 83P IR</td><td></td></tr>
+<tr><td>Elecraft KPA100 HF amplifier 10W In 100W Out</td><td>KX3</td><td>Palm Radio Palm Portable Key</td><td></td></tr>
+<tr><td>Yaesu FT-817HD HF/6M/VHF/UHF 5W with battery pack</td><td></td><td>J-38 straight key – walnut base with 1/8” plug</td><td></td></tr>
+<tr><td>Tokyo High Power HL-45B 1-5W in 45W out</td><td>FT-817</td><td>Vibroplex Deluxe Bug with chrome base</td><td></td></tr>
+<tr><td>LDG Z-817-H Autotuner</td><td>FT-817</td><td>GHD Key Morse Express straight key (mini)</td><td></td></tr>
+<tr><td>LDG Z-817 Autotuner</td><td>FT-817</td><td>Telephonica Corp. CMI-26003A straight key walnut base</td><td></td></tr>
+<tr><td>Diamond SX-20C Cross needle Power/SWR meter</td><td>FT-817</td><td>Elecraft Iambic paddle key with display case</td><td></td></tr>
+<tr><td>PowerWerx SS-30DV power supply #1</td><td></td><td>Begali Adventure magnetic base iambic key with 1/8” plug on 4 ½ x 6 inch steel base</td><td></td></tr>
+<tr><td>PowerWerx SS-30DV power supply #2</td><td></td><td>iP30 Field Antenna SWR Analyzer</td><td></td></tr>
+<tr><td>PowerWerx SPS-30DM power supply</td><td>KX3</td><td>OPEK SWR meter 10W/100W model SWR-3</td><td></td></tr>
+<tr><td>Icom IC-2730A 2M/440 FM transciever</td><td></td><td>Kenwood TM-281A 2M 80W transceiver – No microphone</td><td></td></tr>
+<tr><td>West Mountian Powergate PG-40S power distribution #1</td><td></td><td>Powerfilm portable, foldable solar panel 20W #1</td><td>Powerfilm</td></tr>
+<tr><td>West Mountain Powergate PG-40S power distribution #2</td><td></td><td>Powerfilm portable, foldable solar panel 20W #2</td><td>Powerfilm</td></tr>
+<tr><td>Sotabeams noise filter #1 135W</td><td>KX3</td><td>Powerfilm portable, foldable solar panel 20W #3</td><td>Powerfilm</td></tr>
+<tr><td>Sotabeams noise filter #2 135W</td><td></td><td>Gensun GV-5-L solar MPPT charge controller 14.4V 5A</td><td>Powerfilm</td></tr>
+<tr><td>Sotabeams noise filter #3 135W</td><td></td><td>Powerfilm female cigar light to panel adapter #1</td><td>Powerfilm</td></tr>
+<tr><td>West Mountain Rigrunner 4005 power distribution</td><td></td><td>Powerfilm female cigar light to panel adapter #2</td><td>Powerfilm</td></tr>
+<tr><td>West Mountain Rigrunner 4004U power distribution #1</td><td></td><td>Powerfile daisy chain adapter combines 2 panels parallel</td><td>Powerfilm</td></tr>
+<tr><td>West Mountain Rigrunner 4004U power distribution #2</td><td></td><td>Docker T1 mini 9inch whip magnetic base</td><td></td></tr>
+<tr><td>Pyramid PS15KX power supply</td><td></td><td>LNR precision EndfedZ 40-20-10 wire antenna</td><td></td></tr>
+<tr><td>Alpha Delta 2 position coax switch</td><td></td><td>LNR precision EndfedZ 40-20 wire antenna</td><td></td></tr>
+<tr><td>Daiwa 2 poistion coax switch #1</td><td></td><td>Sotabeams Bandhopper 40-30-20 and Bandspringer wire antennas with BNC to banana plug adapters and Sotabeams carrying bag</td><td></td></tr>
+<tr><td>Daiwa 2 poistion coax switch #2 Pos1 intermittant</td><td></td><td>Sark-110 Steppir Antenna Analyzer 230MHz</td><td></td></tr>
+<tr><td>Kenwood TM-281A 2M FM transciever #1</td><td></td><td>Jackrite 31 foot Fiberglas Kite pole and steel base mount</td><td></td></tr>
+<tr><td>Kenwood TM-281A 2M FM transciever #2 No microphone</td><td></td><td>Chamelon 2 inch hitch mount spring base Hybrid Micro coil with 2 extension sections and capacity hat</td><td></td></tr>
+<tr><td>LDG AT-100ProH Antenna Tuner</td><td></td><td>Hamstick 80M 3/8-24 base thread</td><td></td></tr>
+<tr><td>LDG IT-100 Autotuner</td><td></td><td>Hamstick 40M 3/8-24 base thread</td><td></td></tr>
+<tr><td>ICOM IC-U82 400 FM HT 7W output</td><td></td><td>Hamstick 20M 3/8-24 base thread</td><td></td></tr>
+<tr><td>Antenna Launcher CSV19 Kit &amp; twine, tennis balls</td><td></td><td>Hamstick 15M 3/8-24 base thread</td><td></td></tr>
+<tr><td>AlexLoop Antenna</td><td></td><td>Hamstick 10M 3/8-24 base thread</td><td></td></tr>
+<tr><td>Buddipole short horizontal kit  bag</td><td></td><td>Hamstick 6M 3/8-24 base thread</td><td></td></tr>
+<tr><td>DXWire Mini 10M collapsible mast</td><td></td><td>Comet SBB-5 NMO base 2M/440</td><td></td></tr>
+<tr><td>Chameleon segmented shock-cord 10ft vertical antenna</td><td></td><td>SuperAntenna MP-1 with MP80 </td><td></td></tr>
+<tr><td>Buddipole Tripod – Deluxe Kit with 24” extension kit</td><td></td><td>Diamond K400 3/8-24 hatchback/trunk lid mount</td><td></td></tr>
+<tr><td>Buddipole medium deluxe kit</td><td></td><td>MFJ-910 200W Mobile Antenna Monitor</td><td></td></tr>
+<tr><td>West Mountain Battery Box w/PG40S, 4008 dist</td><td></td><td>SoataBeams WSPRLite</td><td></td></tr>
+<tr><td>Icom IC-82U, charger, extra battery</td><td></td><td>Yaege frequency counter FC-1 needs 3 NiMh batteries</td><td></td></tr>
+<tr><td>Goal Zero Portable Speaker</td><td></td><td>Eleccraft BC-2 balun</td><td>K2, KX3</td></tr>
+<tr><td>Elecraft T1 Auto Antenna Tuner w/BNC &amp; SO-239 adapters</td><td>KX1</td><td></td><td></td></tr>
+</tbody>
+</table>
 
 ### Holiday Party Recap
 

@@ -190,6 +190,22 @@ h2#the-cheap-yellow-display { break-before: page; }
 h2#temple-hill-activated,
 h2#a-stronger-18650-battery-holder-designed-from-photos-and-calipers { break-before: page; }
 
+/* Dale's auction list, two side-by-side Description | Pair with columns.
+   One table so the rows can break across pages. */
+table.auction-split {
+  font-size: 7.4pt;
+  margin: 6px 0 10px;
+}
+table.auction-split th,
+table.auction-split td {
+  padding: 2px 4px;
+  white-space: pre-wrap;
+}
+table.auction-split td:nth-child(2),
+table.auction-split th:nth-child(2) {
+  border-right: 2px solid var(--navy);
+}
+
 /* Draft placeholder for a section that has not arrived. A solid box, not body copy. */
 .placeholder {
   border: 2px solid var(--navy);
