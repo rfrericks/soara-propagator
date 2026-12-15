@@ -1,16 +1,16 @@
 # December 2026 Production Checklist
 
-Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,666 bytes.
+Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Ray Frericks, K6NOV, signed off the content, including the Treasurer's Report. Not published. Close-out is not done. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,014 bytes.
 
 ## Content
 
 - [x] President's Message received — Dale Tyler, W6EDT, December 13 .docx. Printed complete, including "iem" and both addresses. Not proofed. See his submission.
 - [x] Membership meeting preview received and verified — Greg Unruh, WE4BY, soara.org post of December 6, 2026, copied verbatim (BEACON, Randy Luebke, WA4SKI / WSHI290). The January 25 date, 6:30 PM, Murray Center, and 6:00 PM exams were already in the section and were kept. Those exam lines are not in Greg's post.
 - [x] SOARA Saturday report received — Ed WA6ED, November 21 at Gilleran Park, 14 attendees, seven photos, and the December 19 announcement. Full text is in the issue.
-- [x] Announcements and volunteer opportunities included — Dale's January 2027 auction list is under Club News, in two columns, spellings unchanged, empty row dropped. The Holiday Party recap and pictures are still a placeholder. Ed's December 19 announcement is in his report.
+- [x] Announcements and volunteer opportunities included — Dale's January 2027 auction list is under Club News, in two columns, spellings unchanged, empty row dropped. Ed's December 19 announcement is in his report. Ray dropped the Holiday Party recap and pictures for December on 2026-12-14. Dale's message still describes the party.
 - [x] Feature article(s) received — Temple Hill Activated (KN6HI / KO6CZG), wording approved by Ray 2026-11-09. Stronger 18650 Battery Holder (WA6ED PDF, full text, original byline).
-- [ ] Recommended links received and tested; `recommended_links.py check` confirms none were previously recommended — none were submitted. The section is a placeholder. `recommended_links.py check` on 2026-12-13 reported no entries. Not registered.
-- [ ] Treasurer's report received and approved — the marked block is typeset and the figures tie. `approved_for_publication` stays false. This draft is not that sign-off. Needs Ray's approval before the section runs. No ledger spreadsheet is in the repo.
+- [x] Recommended links received and tested; `recommended_links.py check` confirms none were previously recommended — Ray dropped the Recommended Links section for December only on 2026-12-14. None were submitted or registered. The tool, the template, and the generation guide were not changed. The section returns next month.
+- [x] Treasurer's report received and approved — the marked block is typeset and the figures tie. Ray signed off the issue as ready, which covers this section. `approved_for_publication` is true. No ledger spreadsheet is in the repo.
 - [ ] This-month and next-month calendars verified — rows are sourced (see `calendar.md`). Not re-checked against soara.org. December board meeting and December exams are left off. The January board meeting is Monday, February 1, 2027, outside these two months, and is not in the printed tables. Winter Field Day at Gilleran Park is Saturday, January 23, 8:00 AM PST until dark. The row notes that SOARA operates Saturday only, and that the official contest period is Sat 8:00 AM to Sun 1:59 PM PST. Times are Pacific only.
 - [x] Evergreen club information reviewed against `shared/club-information.md` and set in the same form as the November issue. Not re-checked against soara.org for this draft.
 
@@ -37,7 +37,7 @@ Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message 
 - [ ] Published PDF archived in `reference/`
 - [ ] Next issue folder created
 
-Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/compress_pdf.py` stopped at 1,662,869 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file after the photo 04 and photo 07 caption corrections: 18 pages, 881,666 bytes.
+Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/compress_pdf.py` stopped at 1,662,869 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file after Ray dropped the Holiday Party recap and Recommended Links, and signed off the Treasurer's Report: 18 pages, 881,014 bytes. `tools/compress_pdf.py` on this rebuild stopped at 1,662,211 bytes before the photo pass.
 
 ## Draft notes (2026-12-14)
 
@@ -47,11 +47,11 @@ Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/
 - President's Message, Dale Tyler, W6EDT, full text from his December 13 .docx
 - Membership meeting: Monday, January 25, 2027, 6:30 PM, Murray Center, exams at 6:00 PM, plus Greg Unruh, WE4BY's BEACON announcement, verbatim
 - SOARA Saturday report, Ed Barnes, WA6ED, November 21, seven photos, December 19 announcement, and the 2027 wish list
-- Club news: SOARA Online Auction list for January 2027, from Dale, two columns. Holiday Party recap and pictures are still a placeholder (Friday, December 4, 2026)
-- Recommended Links placeholder
+- Club news: SOARA Online Auction list for January 2027, from Dale, two columns. Ray dropped a separate Holiday Party recap on 2026-12-14
+- No Recommended Links section this month. Ray dropped it for December only on 2026-12-14
 - Feature: Temple Hill Activated, approved wording, four photos
 - Feature: Ed Barnes, WA6ED, "A Stronger 18650 Battery Holder, Designed from Photos and Calipers," full article, byline "Written by Claude Opus 5.5 | Prompted by Ed, WA6ED | December 2026," four figures
-- Treasurer's Report from the Propagator block only, October 1 through November 30, 2026. Not approved.
+- Treasurer's Report from the Propagator block only, October 1 through November 30, 2026. Ray signed off the issue as ready. `approved_for_publication` is true
 - SOARA Information from `shared/club-information.md`
 
 ### Not in the issue
@@ -65,4 +65,4 @@ Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/
 
 ### Treasurer
 
-Needs Ray's approval before this section is final. Tie-out is in `submissions/treasurers-report-k0pge.md`. Income, expenses, net, and ending cash close for both years. Beginning cash October 1, 2026, $25,243.07, matches the October issue's September 30 ending cash. `approved_for_publication` is false.
+Ray signed off the issue as ready, which covers this section. Tie-out is in `submissions/treasurers-report-k0pge.md`. Income, expenses, net, and ending cash close for both years. Beginning cash October 1, 2026, $25,243.07, matches the October issue's September 30 ending cash. `approved_for_publication` is true.

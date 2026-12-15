@@ -33,6 +33,6 @@ Dale (W6EDT)
 - Full text of PresidentsMessage_1226.docx, from "I want to wish" through "Dale (W6EDT)." The document title "President's Message – December 2026" is the section heading. The cover email is not printed.
 - Wording and typos were not changed. Kept on purpose: "each and everyone", "an iem", "This is great opportunity", "Kriss Larson", and "his friend Jim" (no callsign in the source).
 - The two addresses are printed as he wrote them: w6edt@soara.org and Greg we4by@soara.org.
-- Holiday Party sentence kept as written: December 4 at the Mission Viejo Community Center, 40 attendees, $600 in door prizes to six winners. The separate Holiday Party recap-and-pictures placeholder stays, because no pictures arrived. His paragraph was not copied into that placeholder.
+- Holiday Party sentence kept as written: December 4 at the Mission Viejo Community Center, 40 attendees, $600 in door prizes to six winners. Ray dropped a separate recap and pictures from this issue on 2026-12-14. His paragraph was not copied anywhere else.
 - Winter Field Day sentence kept as written. The January calendar row uses this sentence for the date, the place (Gilleran Park), and no overnight operation. He gives no start time. "After about 4 p.m." is about operating late, not a start time, so it was not turned into a clock time on the calendar.
 - `approved_for_publication` stays false until Ray accepts this typeset. Dale submitted the message for the issue.

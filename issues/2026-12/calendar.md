@@ -39,7 +39,7 @@ January 16, 2027 is the third Saturday. Winter months use the Murray Center, 9:0
 
 January 25, 2027 is the fourth Monday. January 18 is the third Monday. Club information says January and February meetings move to the fourth Monday because the third Monday is a holiday. Exams at 6:00 PM follow club information and the January meeting facts given for this issue. The calendar has no program column. The Event cell names the program the way the October issue did: Membership Meeting — BEACON, Randy Luebke WA4SKI. That program line is from Greg Unruh, WE4BY, on soara.org, posted December 6, 2026.
 
-There is no December membership meeting. The Holiday Party was Friday, December 4, 2026, before the Monday, December 14 publish date, so it is not listed as an upcoming event. The recap is a placeholder in Club News.
+There is no December membership meeting. The Holiday Party was Friday, December 4, 2026, before the Monday, December 14 publish date, so it is not listed as an upcoming event. Ray dropped a separate recap from this issue on 2026-12-14. Dale's message still describes the party.
 
 Left off on purpose:
 

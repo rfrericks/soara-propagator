@@ -7,8 +7,8 @@ approved_for_publication: false
 
 # Recommended Links
 
-PLACEHOLDER: Recommended Links, not yet received.
+Ray dropped this section for December 2026 on 2026-12-14. It is not in the newsletter. Recommended Links continues next month. `tools/recommended_links.py`, the section template, and the generation guide were not changed. No links were submitted, none were invented, and none were registered.
 
 ## Editor Notes
 
-- No links were submitted. None were invented. `tools/recommended_links.py check` should report no entries. Do not register this issue.
+- `recommended_links.py check` on the assembled newsletter should report no entries, because the section heading is gone.

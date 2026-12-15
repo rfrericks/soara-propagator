@@ -4,7 +4,7 @@ author: "Ron Mosher, K0PGE"
 callsign: "K0PGE"
 reporting_period: "October 1, 2026 through November 30, 2026"
 issue: "December 2026"
-approved_for_publication: false
+approved_for_publication: true
 source: "submissions/_inbox/from-ron-k0pge-financial-statement-for-propagator-2026-12-04.md"
 ---
 
@@ -16,7 +16,7 @@ source: "submissions/_inbox/from-ron-k0pge-financial-statement-for-propagator-20
 <!-- Figures reproduced from the "Financial Statement for Propagator" block only.
 The full ledger workbook was not kept in the repo and was not used. Whole-dollar
 amounts are shown with cents and thousands separators so the table matches the
-November issue. The numbers are Ron's. approved_for_publication stays false. -->
+November issue. The numbers are Ron's. Ray signed off the issue as ready, so approved_for_publication is true. -->
 
 SOARA - Statement of Cash Income & Expenses
 
@@ -43,7 +43,7 @@ October 1, 2026 Through November 30, 2026
 
 ### Approval status
 
-`approved_for_publication: false`. This is a typeset of the marked block. Ron's email to the directors is not a sign-off on this typeset version. The full ledger spreadsheet is not in the repo and was not mined. Nothing from outside the block was added. No narrative paragraph was drafted. One would need Ron's sign-off, and Ray's, before it ran.
+`approved_for_publication: true`. Ray signed off the issue as ready, which covers this typeset of the marked block. The full ledger spreadsheet is not in the repo and was not mined. Nothing from outside the block was added. No narrative paragraph was drafted.
 
 ### Verification performed (2026-12-13)
 

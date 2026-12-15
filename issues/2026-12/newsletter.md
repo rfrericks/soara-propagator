@@ -11,10 +11,11 @@ status: draft
 
 **South Orange Amateur Radio Association | December 2026**
 
-<!-- Draft for Ray Frericks, K6NOV. Not for publication.
+<!-- Content signed off by Ray Frericks, K6NOV. Not yet published.
 Upcoming SOARA Events stays FIRST. SOARA Information stays LAST.
-Placeholders mark sections that have not arrived.
-Treasurer's report is typeset from the marked block and is not approved. -->
+No open placeholder sections. Treasurer's report is the marked block,
+approved_for_publication true. Close-out (website, sent announcement,
+reference archive, next issue folder) is not done. -->
 
 ## Upcoming SOARA Events
 
@@ -217,14 +218,6 @@ Bidding details are in the President's Message.
 </tbody>
 </table>
 
-### Holiday Party Recap
-
-<div class="placeholder">PLACEHOLDER: Holiday Party recap and pictures. The party was Friday, December 4, 2026. Recap and photos not yet received.</div>
-
-## Recommended Links
-
-<div class="placeholder">PLACEHOLDER: Recommended Links, not yet received</div>
-
 ## Temple Hill Activated
 
 **From a report by Mark Wisniewski, KO6CZG, and Steve Johnson, KN6HI**
@@ -315,7 +308,7 @@ At the time of writing, the design is finished but not yet printed. The suggeste
 ## Treasurer's Report
 
 <!-- Typeset from the marked "Financial Statement for Propagator" block only.
-approved_for_publication is false. Needs Ray's approval before this section runs.
+Ray signed off the issue as ready, so approved_for_publication is true.
 Whole-dollar cells show cents and thousands separators. Digits are Ron's. -->
 
 SOARA - Statement of Cash Income & Expenses
