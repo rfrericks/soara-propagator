@@ -1,6 +1,6 @@
 # December 2026 Production Checklist
 
-Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Ray Frericks, K6NOV, signed off the content, including the Treasurer's Report. Not published. Close-out is not done. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,014 bytes.
+Published Monday, December 14, 2026. Ray Frericks, K6NOV, uploaded the PDF to soara.org and posted the groups.io notice that evening. The file he published is `Propagator-2026-12.pdf`, 18 pages, 881,014 bytes. Ray signed off the content, including the Treasurer's Report, on December 14. Holiday Party recap and Recommended Links were dropped for this month only; Recommended Links resumes in January.
 
 ## Content
 
@@ -31,11 +31,11 @@ Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message 
 - [ ] Final proof reviewed by a second person
 - [x] Final PDF filename is `Propagator-2026-12.pdf`
 - [x] PDF links and images checked
-- [ ] Newsletter published to website
+- [x] Newsletter published to website (soara.org, 2026-12-14, Ray K6NOV)
 - [x] Announcement email generated: `python tools/build_announcement.py issues/2026-12/newsletter.md` (see `templates/announcement-email.md`). Not sent.
-- [ ] Newsletter announcement sent
-- [ ] Published PDF archived in `reference/`
-- [ ] Next issue folder created
+- [x] Newsletter announcement sent (groups.io, 2026-12-14, Ray K6NOV)
+- [x] Published PDF archived in `reference/`
+- [x] Next issue folder created (issues/2027-01)
 
 Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/compress_pdf.py` stopped at 1,662,869 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file after Ray dropped the Holiday Party recap and Recommended Links, and signed off the Treasurer's Report: 18 pages, 881,014 bytes. `tools/compress_pdf.py` on this rebuild stopped at 1,662,211 bytes before the photo pass.
 

@@ -4,7 +4,7 @@ club: "South Orange Amateur Radio Association"
 issue: "December 2026"
 publication_date: "2026-12-14"
 editor: "Ray Frericks, K6NOV"
-status: draft
+status: published
 ---
 
 # The Propagator
