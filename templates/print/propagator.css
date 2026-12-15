@@ -185,6 +185,40 @@ h2#president-s-message { break-before: page; }
    byline, and opening photo together instead of leaving the title alone at
    the bottom of the club-news page. */
 h2#the-cheap-yellow-display { break-before: page; }
+/* December 2026 features are photo-heavy. Start each on a fresh page so the
+   title is not left behind the opening figure. */
+h2#temple-hill-activated,
+h2#a-stronger-18650-battery-holder-designed-from-photos-and-calipers { break-before: page; }
+
+/* Dale's auction list, two side-by-side Description | Pair with columns.
+   One table so the rows can break across pages. */
+table.auction-split {
+  font-size: 7.4pt;
+  margin: 6px 0 10px;
+}
+table.auction-split th,
+table.auction-split td {
+  padding: 2px 4px;
+  white-space: pre-wrap;
+}
+table.auction-split td:nth-child(2),
+table.auction-split th:nth-child(2) {
+  border-right: 2px solid var(--navy);
+}
+
+/* Draft placeholder for a section that has not arrived. A solid box, not body copy. */
+.placeholder {
+  border: 2px solid var(--navy);
+  background: #fff8e6;
+  color: var(--navy);
+  font-family: "Helvetica", "Arial", sans-serif;
+  font-weight: 700;
+  font-size: 11pt;
+  line-height: 1.35;
+  padding: 14px 16px;
+  margin: 10px 0 14px;
+  break-inside: avoid;
+}
 
 hr { border: 0; border-top: 1px solid var(--rule); margin: 16px 0; }
 

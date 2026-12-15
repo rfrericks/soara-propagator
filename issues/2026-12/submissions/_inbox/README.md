@@ -34,8 +34,10 @@ inbox stays as the untouched record of what was received.
   - soara-saturday-stan-battery-box-km6vmi-wa6ed-01.jpeg — Stan, KM6VMI, with his heavy duty battery box, 12V 100A
   - soara-saturday-stan-battery-box-lid-km6vmi-wa6ed-02.jpeg — close-up of the same box (no separate caption; follows the Stan photo)
   - soara-saturday-greg-antenna-analyzer-we4by-wa6ed-03.jpeg — Greg, WE4BY, measuring his antenna he bought in the SOARA auction
-  - soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg — David, W6DS, in the foreground, Greg, N6PM, testing new antenna (Ed noted maybe W6INE too)
+  - soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg — David, W6DS, in the foreground, Greg, WE4BY, testing new antenna (Ed noted maybe W6INE too)
   - soara-saturday-bob-ravi-n5kzv-kn6sip-wa6ed-05.jpeg — Bob, N5KZV, and Ravi, KN6SIP, talking ham radio
   - soara-saturday-ragchew-wa6ed-06.jpeg — Ragchew time
-  - soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg — Greg, WE4BY, and Mark, KO6CZG
+  - soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg — Greg, N6PM, and Mark, KO6CZG
   All photos credited to Ed, WA6ED.
+- 2026-12-13: from-dale-w6edt-presidents-message-and-auction-list-email.txt — Dale Tyler, W6EDT (President), "President's Mesage and Auction List (Finally)" (received 5:24 PM PT, after the Dec 11 deadline; Dale asked that the items list be reformatted as needed, "maybe two columns?"). Attachments saved as from-dale-w6edt-presidents-message-1226.docx ("President's Message – December 2026") and from-dale-w6edt-online-auction-items-descriptions-january-2027.docx (leftover auction items for sale from the club; two-column table "Description" / "Pair with", 85 item rows plus one blank row, no prices or title in the document). Plain-text extracts saved next to each as .md (wording unchanged).
+- 2026-12-15: from-soara-org-january-2027-membership-meeting.md — Greg Unruh, WE4BY, January membership meeting program, posted December 6, 2026 at https://www.soara.org/2026/12/membership-meeting-january-25-2027-630-pm-murray-center/ ("January Membership Meeting – BEACON"; Randy Luebke, WA4SKI / WSHI290). Text saved as posted. Ray supplied it for this issue.

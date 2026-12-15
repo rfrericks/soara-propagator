@@ -1,17 +1,11 @@
-# Issue Workspace
+# December 2026
 
-Rename this folder from `_template` to the issue's `YYYY-MM`.
+Draft of The Propagator for publication Monday, December 14, 2026. Not published.
 
-Then:
+Assembled from the submissions already in this folder. `newsletter.md` is the source. `Propagator-2026-12.pdf` is the review file (18 pages, 881,014 bytes). `announcement-2026-12.txt` is the unsent member notice.
 
-1. Copy `../../templates/newsletter.md` here as `newsletter.md`.
-2. Copy `../../templates/production-checklist.md` here as `checklist.md`.
-3. Drop raw contributor material (email, docx, pdf, photos) in
-   `submissions/_inbox/` exactly as received.
-4. Normalize each raw item into a structured file in `submissions/`, preserving
-   the contributor's wording.
-5. Place publication-ready photos, charts, and graphics in `assets/`.
-6. Assemble and edit the issue in `newsletter.md`, then render with
-   `python ../../tools/build_pdf.py newsletter.md`.
+Dale Tyler, W6EDT's President's Message is in, complete, including his typos. His January 2027 auction list is under Club News, in two side-by-side columns. Winter Field Day is on the January calendar at Gilleran Park: Saturday, January 23, 8:00 AM PST until dark. SOARA operates Saturday only. The official contest period in the row is Sat 8:00 AM to Sun 1:59 PM PST. The January 25 meeting program is Greg Unruh, WE4BY's BEACON announcement, copied from soara.org.
 
-See `docs/generation-guide.md` for the full procedure.
+Ray dropped the Holiday Party recap and the Recommended Links section for December on 2026-12-14. Recommended Links continues next month. The Treasurer's Report is the marked block only, and Ray signed off the issue as ready, so `approved_for_publication` is true. The full ledger workbook is not in this repo. Close-out is not done.
+
+See `checklist.md` for what was checked and what was left off.
