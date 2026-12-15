@@ -2,13 +2,12 @@
 
 Draft of The Propagator for publication Monday, December 14, 2026. Not published.
 
-Assembled from the submissions already in this folder. `newsletter.md` is the source. `Propagator-2026-12.pdf` is the review file (18 pages, 880,983 bytes). `announcement-2026-12.txt` is the unsent member notice.
+Assembled from the submissions already in this folder. `newsletter.md` is the source. `Propagator-2026-12.pdf` is the review file (18 pages, 881,586 bytes). `announcement-2026-12.txt` is the unsent member notice.
 
-Dale Tyler, W6EDT's President's Message is in, complete, including his typos. His January 2027 auction list is under Club News, in two side-by-side columns. Winter Field Day (January 23–24, Gilleran Park, no overnight operation) is on the January calendar.
+Dale Tyler, W6EDT's President's Message is in, complete, including his typos. His January 2027 auction list is under Club News, in two side-by-side columns. Winter Field Day (January 23–24, Gilleran Park, no overnight operation) is on the January calendar. The January 25 meeting program is Greg Unruh, WE4BY's BEACON announcement, copied from soara.org.
 
 Placeholders, in bordered boxes in the PDF, are still waiting on:
 
-- January 25, 2027 meeting program and speaker
 - Holiday Party recap and pictures (the party was Friday, December 4, 2026)
 - Recommended Links
 

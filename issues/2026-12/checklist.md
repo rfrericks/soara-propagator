@@ -1,11 +1,11 @@
 # December 2026 Production Checklist
 
-Draft assembled 2026-12-13 and updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 880,983 bytes.
+Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,586 bytes.
 
 ## Content
 
 - [x] President's Message received — Dale Tyler, W6EDT, December 13 .docx. Printed complete, including "iem" and both addresses. Not proofed. See his submission.
-- [ ] Membership meeting preview received and verified — no announcement arrived. The January 25, 2027 date, 6:30 PM, Murray Center, and 6:00 PM exams are in the section. The program and speaker are a placeholder.
+- [x] Membership meeting preview received and verified — Greg Unruh, WE4BY, soara.org post of December 6, 2026, copied verbatim (BEACON, Randy Luebke, WA4SKI / WSHI290). The January 25 date, 6:30 PM, Murray Center, and 6:00 PM exams were already in the section and were kept. Those exam lines are not in Greg's post.
 - [x] SOARA Saturday report received — Ed WA6ED, November 21 at Gilleran Park, 14 attendees, seven photos, and the December 19 announcement. Full text is in the issue.
 - [x] Announcements and volunteer opportunities included — Dale's January 2027 auction list is under Club News, in two columns, spellings unchanged, empty row dropped. The Holiday Party recap and pictures are still a placeholder. Ed's December 19 announcement is in his report.
 - [x] Feature article(s) received — Temple Hill Activated (KN6HI / KO6CZG), wording approved by Ray 2026-11-09. Stronger 18650 Battery Holder (WA6ED PDF, full text, original byline).
@@ -37,7 +37,7 @@ Draft assembled 2026-12-13 and updated 2026-12-14 with Dale Tyler, W6EDT's messa
 - [ ] Published PDF archived in `reference/`
 - [ ] Next issue folder created
 
-Rebuilt 2026-12-14. `tools/compress_pdf.py` stopped at 1,662,177 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file: 18 pages, 880,983 bytes.
+Rebuilt 2026-12-15 after the January meeting program was added. `tools/compress_pdf.py` stopped at 1,662,779 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file: 18 pages, 881,586 bytes.
 
 ## Draft notes (2026-12-14)
 
@@ -45,7 +45,7 @@ Rebuilt 2026-12-14. `tools/compress_pdf.py` stopped at 1,662,177 bytes. A second
 
 - Upcoming events (December 2026 and January 2027), including Winter Field Day
 - President's Message, Dale Tyler, W6EDT, full text from his December 13 .docx
-- Membership meeting facts for Monday, January 25, 2027, with the program and speaker as a placeholder
+- Membership meeting: Monday, January 25, 2027, 6:30 PM, Murray Center, exams at 6:00 PM, plus Greg Unruh, WE4BY's BEACON announcement, verbatim
 - SOARA Saturday report, Ed Barnes, WA6ED, November 21, seven photos, December 19 announcement, and the 2027 wish list
 - Club news: SOARA Online Auction list for January 2027, from Dale, two columns. Holiday Party recap and pictures are still a placeholder (Friday, December 4, 2026)
 - Recommended Links placeholder

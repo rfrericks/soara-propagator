@@ -23,7 +23,7 @@ December license exams are not listed: there is no December membership meeting.
 The January board meeting falls on Monday, February 1, 2027, outside these two
 months, and is not listed. Winter Field Day is from Dale W6EDT's message:
 January 23–24, 2027, Gilleran Park, no overnight operation. No start time was
-given, so none was added. No January program title was available. -->
+given, so none was added. The January 25 meeting row names the program in the Event column: there is no separate program column. -->
 
 ### This Month — December 2026
 
@@ -40,7 +40,7 @@ There is no December membership meeting. The Holiday Party was Friday, December 
 | Saturday, January 16 | 9:00 AM–noon | SOARA Elmer Saturday | Murray Center |
 | Saturday, January 23 – Sunday, January 24 | No overnight operation | Winter Field Day | Gilleran Park |
 | Monday, January 25 | 6:00 PM | Ham Radio License Exams | Murray Center |
-| Monday, January 25 | 6:30 PM | Membership Meeting | Murray Center |
+| Monday, January 25 | 6:30 PM | Membership Meeting — BEACON, Randy Luebke WA4SKI | Murray Center |
 
 The January membership meeting is Monday, January 25, the fourth Monday. In January and February the meeting is held on the fourth Monday, because the third Monday is a holiday.
 
@@ -73,7 +73,17 @@ Dale (W6EDT)
 
 There is no membership meeting in December. The next SOARA membership meeting is Monday, January 25, 2027, at 6:30 PM at the Murray Center. License exams are at 6:00 PM, before the meeting. In January and February the meeting is held on the fourth Monday, because the third Monday is a holiday.
 
-<div class="placeholder">PLACEHOLDER: January meeting program and speaker, not yet received</div>
+### January Membership Meeting – BEACON
+
+Randy Luebke, WA4SKI / WSHI290, will be talking about The BEACON exercise. Randy is the BEACON Outreach Coordinator, covering all of California.
+
+The BEACON exercise will be held on Thursday, April 29, 2027, 0900 to 1700 (9am to 5pm, local time), so there will be plenty of time to get set up and register.
+
+We are not planning to add Zoom for this meeting, so please show up in person if you want to participate.
+
+We'll see you there.
+
+73, Greg Unruh, WE4BY
 
 ## SOARA Saturday Report
 
