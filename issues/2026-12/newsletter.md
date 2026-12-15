@@ -107,9 +107,9 @@ Donuts cost $20. Thanks Greg N6PM for picking up the donuts! We now have a $42 b
 
 *Greg WE4BY measuring his antenna he bought in the SOARA auction. Photo by Ed Barnes, WA6ED.*
 
-![David W6DS in the foreground and Greg N6PM testing a new antenna](assets/soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg)
+![David W6DS in the foreground and Greg WE4BY testing a new antenna](assets/soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg)
 
-*David W6DS, in the foreground, Greg N6PM testing new antenna. Maybe W6INE too. Photo by Ed Barnes, WA6ED.*
+*David W6DS, in the foreground, Greg WE4BY testing new antenna. Maybe W6INE too. Photo by Ed Barnes, WA6ED.*
 
 ![Bob N5KZV and Ravi KN6SIP talking ham radio](assets/soara-saturday-bob-ravi-n5kzv-kn6sip-wa6ed-05.jpeg)
 
@@ -119,9 +119,9 @@ Donuts cost $20. Thanks Greg N6PM for picking up the donuts! We now have a $42 b
 
 *Ragchew time. Photo by Ed Barnes, WA6ED.*
 
-![Greg WE4BY and Mark KO6CZG](assets/soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg)
+![Greg N6PM and Mark KO6CZG](assets/soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg)
 
-*Greg WE4BY and Mark KO6CZG. Photo by Ed Barnes, WA6ED.*
+*Greg N6PM and Mark KO6CZG. Photo by Ed Barnes, WA6ED.*
 
 ### December SOARA Elmer Saturday
 

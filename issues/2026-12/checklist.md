@@ -1,6 +1,6 @@
 # December 2026 Production Checklist
 
-Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,673 bytes.
+Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,666 bytes.
 
 ## Content
 
@@ -21,7 +21,7 @@ Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message 
 - [ ] Technical claims and regulatory guidance checked — the 18650 article is printed as written. Dimensions, stress estimates, and print settings were not re-tested. Temple Hill wording was already approved and was not rewritten.
 - [x] Links tested — no new article links. https://www.soara.org returned HTTP 200 on 2026-12-13. Recommended Links has no URLs.
 - [ ] Contributor permissions and credits confirmed — photo credit lines were added from the submissions. Ray should confirm.
-- [x] Image captions and credits included. Ed's caption sentences were kept. The battery-box lid had no caption in the email; a close-up line was added and is flagged in his submission.
+- [x] Image captions and credits included. Ed's caption sentences were kept. The battery-box lid had no caption in the email; a close-up line was added and is flagged in his submission. Ray corrected two captions on 2026-12-14. Photo 04, the Greg with the antenna, is Greg WE4BY, not N6PM. Photo 07, the Greg with Mark KO6CZG, is Greg N6PM, not WE4BY. Only those captions were changed. The attendee list and the donut line still say N6PM, which is correct. The image files were not renamed.
 - [x] Spelling, grammar, and formatting reviewed. Mechanical date and time formatting in Ed's report is listed in his submission. Wording that might be wrong was not changed.
 
 ## Publication
@@ -37,7 +37,7 @@ Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message 
 - [ ] Published PDF archived in `reference/`
 - [ ] Next issue folder created
 
-Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/compress_pdf.py` stopped at 1,662,869 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file after the Winter Field Day time update: 18 pages, 881,673 bytes.
+Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/compress_pdf.py` stopped at 1,662,869 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file after the photo 04 and photo 07 caption corrections: 18 pages, 881,666 bytes.
 
 ## Draft notes (2026-12-14)
 

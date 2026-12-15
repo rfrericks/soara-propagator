@@ -30,9 +30,9 @@ Donuts cost $20. Thanks Greg N6PM for picking up the donuts! We now have a $42 b
 
 *Greg WE4BY measuring his antenna he bought in the SOARA auction. Photo by Ed Barnes, WA6ED.*
 
-![David W6DS in the foreground and Greg N6PM testing a new antenna](../assets/soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg)
+![David W6DS in the foreground and Greg WE4BY testing a new antenna](../assets/soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg)
 
-*David W6DS, in the foreground, Greg N6PM testing new antenna. Maybe W6INE too. Photo by Ed Barnes, WA6ED.*
+*David W6DS, in the foreground, Greg WE4BY testing new antenna. Maybe W6INE too. Photo by Ed Barnes, WA6ED.*
 
 ![Bob N5KZV and Ravi KN6SIP talking ham radio](../assets/soara-saturday-bob-ravi-n5kzv-kn6sip-wa6ed-05.jpeg)
 
@@ -42,9 +42,9 @@ Donuts cost $20. Thanks Greg N6PM for picking up the donuts! We now have a $42 b
 
 *Ragchew time. Photo by Ed Barnes, WA6ED.*
 
-![Greg WE4BY and Mark KO6CZG](../assets/soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg)
+![Greg N6PM and Mark KO6CZG](../assets/soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg)
 
-*Greg WE4BY and Mark KO6CZG. Photo by Ed Barnes, WA6ED.*
+*Greg N6PM and Mark KO6CZG. Photo by Ed Barnes, WA6ED.*
 
 ### December SOARA Elmer Saturday
 
@@ -91,10 +91,10 @@ Seven photographs already filed in `assets/`, in the order of Ed's captions. The
 | soara-saturday-stan-battery-box-km6vmi-wa6ed-01.jpeg | Stan's KM6VMI, with his heavy duty battery box. 12V 100A. | Ed Barnes, WA6ED | Submitted by Ed with the report |
 | soara-saturday-stan-battery-box-lid-km6vmi-wa6ed-02.jpeg | Close-up of the same heavy duty battery box. No separate caption in the email. | Ed Barnes, WA6ED | Submitted by Ed with the report |
 | soara-saturday-greg-antenna-analyzer-we4by-wa6ed-03.jpeg | Greg WE4BY measuring his antenna he bought in the SOARA auction. | Ed Barnes, WA6ED | Submitted by Ed with the report |
-| soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg | David W6DS, in the foreground, Greg N6PM testing new antenna. Maybe W6INE too. | Ed Barnes, WA6ED | Submitted by Ed with the report |
+| soara-saturday-david-greg-antenna-w6ds-n6pm-wa6ed-04.jpeg | David W6DS, in the foreground, Greg WE4BY testing new antenna. Maybe W6INE too. | Ed Barnes, WA6ED | Submitted by Ed with the report |
 | soara-saturday-bob-ravi-n5kzv-kn6sip-wa6ed-05.jpeg | Bob N5KZV, and Ravi KN6SIP talking ham radio. | Ed Barnes, WA6ED | Submitted by Ed with the report |
 | soara-saturday-ragchew-wa6ed-06.jpeg | Ragchew time. | Ed Barnes, WA6ED | Submitted by Ed with the report |
-| soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg | Greg WE4BY and Mark KO6CZG. | Ed Barnes, WA6ED | Submitted by Ed with the report |
+| soara-saturday-greg-mark-we4by-ko6czg-wa6ed-07.jpeg | Greg N6PM and Mark KO6CZG. | Ed Barnes, WA6ED | Submitted by Ed with the report |
 
 ## Editor Notes
 
