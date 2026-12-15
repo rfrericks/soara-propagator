@@ -21,9 +21,9 @@ Treasurer's report is typeset from the marked block and is not approved. -->
 <!-- Prepared from calendar.md. December board meeting and
 December license exams are not listed: there is no December membership meeting.
 The January board meeting falls on Monday, February 1, 2027, outside these two
-months, and is not listed. Winter Field Day is from Dale W6EDT's message:
-January 23–24, 2027, Gilleran Park, no overnight operation. No start time was
-given, so none was added. The January 25 meeting row names the program in the Event column: there is no separate program column. -->
+months, and is not listed. Winter Field Day is at Gilleran Park. Ray set the time in Pacific:
+Saturday, January 23, 8:00 AM PST until dark. SOARA operates Saturday only.
+Official contest period is Sat 8:00 AM to Sun 1:59 PM PST. No UTC or EST times. The January 25 meeting row names the program in the Event column: there is no separate program column. -->
 
 ### This Month — December 2026
 
@@ -38,7 +38,7 @@ There is no December membership meeting. The Holiday Party was Friday, December 
 | Date | Time | Event | Location |
 |---|---|---|---|
 | Saturday, January 16 | 9:00 AM–noon | SOARA Elmer Saturday | Murray Center |
-| Saturday, January 23 – Sunday, January 24 | No overnight operation | Winter Field Day | Gilleran Park |
+| Saturday, January 23 | 8:00 AM PST until dark | Winter Field Day — SOARA operates Saturday only, until dark. Official contest period: Sat 8:00 AM to Sun 1:59 PM PST. | Gilleran Park |
 | Monday, January 25 | 6:00 PM | Ham Radio License Exams | Murray Center |
 | Monday, January 25 | 6:30 PM | Membership Meeting — BEACON, Randy Luebke WA4SKI | Murray Center |
 

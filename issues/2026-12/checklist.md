@@ -1,6 +1,6 @@
 # December 2026 Production Checklist
 
-Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,586 bytes.
+Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message and auction list, and updated 2026-12-15 with the January meeting program. Not published. Ray Frericks, K6NOV, has not proofed it. The review file is `Propagator-2026-12.pdf`, 18 pages, 881,673 bytes.
 
 ## Content
 
@@ -11,7 +11,7 @@ Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message 
 - [x] Feature article(s) received — Temple Hill Activated (KN6HI / KO6CZG), wording approved by Ray 2026-11-09. Stronger 18650 Battery Holder (WA6ED PDF, full text, original byline).
 - [ ] Recommended links received and tested; `recommended_links.py check` confirms none were previously recommended — none were submitted. The section is a placeholder. `recommended_links.py check` on 2026-12-13 reported no entries. Not registered.
 - [ ] Treasurer's report received and approved — the marked block is typeset and the figures tie. `approved_for_publication` stays false. This draft is not that sign-off. Needs Ray's approval before the section runs. No ledger spreadsheet is in the repo.
-- [ ] This-month and next-month calendars verified — rows are sourced (see `calendar.md`). Not re-checked against soara.org. December board meeting and December exams are left off. The January board meeting is Monday, February 1, 2027, outside these two months, and is not in the printed tables. Winter Field Day, January 23–24 at Gilleran Park, no overnight operation, is now listed from Dale's message. No start time was in that message, so none was added.
+- [ ] This-month and next-month calendars verified — rows are sourced (see `calendar.md`). Not re-checked against soara.org. December board meeting and December exams are left off. The January board meeting is Monday, February 1, 2027, outside these two months, and is not in the printed tables. Winter Field Day at Gilleran Park is Saturday, January 23, 8:00 AM PST until dark. The row notes that SOARA operates Saturday only, and that the official contest period is Sat 8:00 AM to Sun 1:59 PM PST. Times are Pacific only.
 - [x] Evergreen club information reviewed against `shared/club-information.md` and set in the same form as the November issue. Not re-checked against soara.org for this draft.
 
 ## Editing and Fact Check
@@ -37,7 +37,7 @@ Draft assembled 2026-12-13, updated 2026-12-14 with Dale Tyler, W6EDT's message 
 - [ ] Published PDF archived in `reference/`
 - [ ] Next issue folder created
 
-Rebuilt 2026-12-15 after the January meeting program was added. `tools/compress_pdf.py` stopped at 1,662,779 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file: 18 pages, 881,586 bytes.
+Rebuilt 2026-12-15 after the Winter Field Day times were set in Pacific. `tools/compress_pdf.py` stopped at 1,662,869 bytes. A second pass recompressed the fifteen photographs only (JPEG, longest side 880 px, quality 44) and left the masthead logo alone. No text was changed. Final file after the Winter Field Day time update: 18 pages, 881,673 bytes.
 
 ## Draft notes (2026-12-14)
 
@@ -59,7 +59,7 @@ Rebuilt 2026-12-15 after the January meeting program was added. `tools/compress_
 - Mark's line "Posted to SOTA, first time this year so got credit!" It is not in the approved Temple Hill wording, and it was not added.
 - A callsign for the Alta Loma SSB contact. The approved wording says "a station in Alta Loma" and does not name the station. No callsign is in the source.
 - Ron's full ledger workbook, and the CD and checking figures in his email. Only the marked block is printed.
-- A start time for Winter Field Day. Dale gives the dates, Gilleran Park, and no overnight operation. He does not give a start time.
+- UTC and EST clock times. Winter Field Day is printed in Pacific only.
 - A December board meeting, December license exams, and a board meeting inside January. See `calendar.md`.
 - Recommended links were not registered. Nothing was copied to `reference/`. No January issue folder was created.
 

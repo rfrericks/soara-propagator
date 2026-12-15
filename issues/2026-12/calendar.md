@@ -21,7 +21,7 @@ Dates, locations, and times are subject to change. Check the
 | Date | Time | Event | Location |
 |---|---|---|---|
 | Saturday, January 16 | 9:00 AM–noon | SOARA Elmer Saturday | Murray Center |
-| Saturday, January 23 – Sunday, January 24 | No overnight operation | Winter Field Day | Gilleran Park |
+| Saturday, January 23 | 8:00 AM PST until dark | Winter Field Day — SOARA operates Saturday only, until dark. Official contest period: Sat 8:00 AM to Sun 1:59 PM PST. | Gilleran Park |
 | Monday, January 25 | 6:00 PM | Ham Radio License Exams | Murray Center |
 | Monday, January 25 | 6:30 PM | Membership Meeting — BEACON, Randy Luebke WA4SKI | Murray Center |
 
@@ -46,6 +46,6 @@ Left off on purpose:
 - December board meeting. The board meets the Monday after the membership meeting. December has no membership meeting. The November issue found no source that schedules or cancels a December 2026 board meeting. None was invented.
 - December license exams. Exams are held before regular meetings. There is no December meeting. The November issue left a December exam session off. None was added.
 - A January board meeting inside January. The Monday after January 25 is Monday, February 1, 2027. That date is outside this issue's two months. It is in Major Events Ahead above and is not in the printed tables. Recent printed calendars list the board row as 7:00 PM. The 7:00–9:00 PM range is the standing description (the November checklist's note of the board page, and the instruction for this issue).
-- Winter Field Day is now listed. Dale Tyler, W6EDT, wrote that it is January 23 at Gilleran Park, that the event is the 23rd and 24th, and that SOARA generally does not operate overnight. No start time is in his message. "After about 4 p.m." is his note for anyone who wants to operate late, and it stays in his message rather than as a clock time on this row. The time column says "No overnight operation" so a start time is not invented.
+- Winter Field Day is listed at Gilleran Park. Dale's message still says January 23, the 23rd and 24th, and no overnight operation; that wording was not changed. Ray supplied the times in Pacific: the official operating period is 8:00 AM PST Saturday, January 23, to 1:59 PM PST Sunday, January 24. Setup may start no earlier than 8:00 AM PST Friday, January 22, with a cumulative setup maximum of 12 hours. That Friday line is not a separate calendar row. The printed row is Saturday, January 23, 8:00 AM PST until dark, because SOARA usually operates only on Saturday and leaves when it gets dark. No UTC or EST times are printed.
 
 The soara.org calendar was not re-checked for this draft. Ray should confirm the rows before publication.
