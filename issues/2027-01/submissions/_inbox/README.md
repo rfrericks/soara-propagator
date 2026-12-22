@@ -22,3 +22,7 @@ parent `submissions/` folder using the matching section template, preserving the
 contributor's wording (see `docs/generation-guide.md`). Photos move to
 `../../assets/` with descriptive names. Nothing here is edited in place — the
 inbox stays as the untouched record of what was received.
+
+## Received
+
+- 2026-12-22: from-ed-wa6ed-recommended-link-antenna-video-email.txt — Ed Barnes, WA6ED, forwarded "Re: interesting ham antenna development" (received 9:55 AM PT). Recommended Links for January 2027: YouTube video https://www.youtube.com/watch?v=l3TgqYoVRpU, "Adam Savage Learns about Faraday Cloth Radio Antennas!" (Adam Savage's Tested), about compact, light weight ham antennas by Ben Eadie (HamRadioRookie.com). Ray asked to include it in Recommended Links for the next issue.

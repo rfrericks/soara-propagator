@@ -1,0 +1,43 @@
+Source type: Email forward
+Date received: December 22, 2026 (9:55 AM PT)
+Contributor: Ed Barnes, WA6ED (forwarded)
+Subject: Re: interesting ham antenna development
+Intended use: Recommended Links section, January 2027 issue of The Propagator.
+  Ray K6NOV asked on December 22, 2026 to include this YouTube video in
+  Recommended Links for the next issue.
+YouTube link: https://www.youtube.com/watch?v=l3TgqYoVRpU
+Public video title (YouTube oEmbed, checked December 22, 2026): "Adam Savage Learns about Faraday Cloth Radio Antennas!" (channel: Adam Savage's Tested)
+
+Privacy redaction: email addresses, headers and recipient list removed.
+
+--- Message body (verbatim, including forwarded thread) ---
+
+Thanks Patti and Brian!
+
+Copying others. These are really cool antennas. See YouTube link. www.vfcomms.coms 
+
+Ed, WA6ED 
+
+Sent from my iPhone. 
+
+> On Dec 20, 2026, at 9:34 AM, Brian Roode wrote:
+> 
+> ﻿Ah, the SFX guy from Canada!   Fun video, thanks Patti!
+> 
+> Brian
+> 
+>> On Dec 19, 2026, at 15:43, Patti Peschel wrote:
+>> 
+>> Hi guys - came across this video on Adam Savage's Tested about how Ben Eadie (HamRadioRookie.com) developed some compact, light weight ham antennas.
+>> 
+>> https://www.youtube.com/watch?v=l3TgqYoVRpU
+>> 
+>> Looks very interesting for SOTA, POTA and RV setups
+>> 
+>> Patti
+>> AD6OH
+>> 
+>> 
+>> --
+>> This email has been checked for viruses by Avast antivirus software.
+>> www.avast.com
