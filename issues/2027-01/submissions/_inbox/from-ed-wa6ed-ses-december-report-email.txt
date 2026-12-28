@@ -1,0 +1,123 @@
+Source type: Email submission (via SOARA board groups.io list)
+Date received: December 26, 2026 (6:34 PM PT)
+Contributor: Ed, WA6ED
+Subject: [Soara Board] SES December Report 2026
+Attachments saved in this folder: IMG_6367.JPG, IMG_6371.JPG, 61f FU8aPzL.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_PI2026-bauwinter-socialshare-l-nondeal,TopLeft,0,0_CR0,0,1910,1000_QL100_.jpg, IMG_6374.JPG
+
+Privacy redaction: email addresses, headers and list footer removed.
+
+--- Message body (verbatim) ---
+
+NOV Ray, here you go!
+73,
+Ed
+
+﻿SOARA Elmer Saturday December Report 12/19/2026
+
+We had all kinds of fun this time. Lots of different demos. Thank you all for attending and participating.
+
+13 Attendees: Ed WA6ED, Ray AE6H, Greg N6PM, Tom W6TRG, Mike KO6AOL﻿, Brian NJ6N, Mike WD6E, Ray K6NOV, Ravi KN6SIP, Jimmy KK6TTL, Dale W6EDT, Steve KN6HI, Patti AD6OH.
+
+Thank you Greg N6PM for getting the donuts. We started with $42, $20 was paid for donuts, $39 in donations, giving a $61 balance.
+
+Ray AE6H showed a video on DipStick. This is open-source software to make the NanoVNA easier to use for an antenna analyzer. But, you lose S2 functionally. This software is under development and updated occasionally. It runs on some but not all flavors of NanoVNA’s. Be sure to save your current software files before trying dipstick. https://github.com/HamRadioDude/NanoVNA-DipStick
+
+Ray, AE6H describing DipStick software running on the NanoVNA.
+
+Here’s everyone watching the DipStick video.
+
+Ravi KN6SIP having CW fun with a CW keyer practice keyboard.
+
+	
+DYKB Morse Code CW Practice Transmit Keyboard with OLED Display USB Electronic Keyer for HAM Radio (https://www.amazon.com/Practice-Transmit-Keyboard-Display-Electronic/dp/B0H2S6C5HZ/ref=sr_1_17?crid=28W7KOC5VN8AR&dib_tag=se&keywords=Odorkie+cw+keyer&qid=1798249666&sprefix=odorkie+cw+keyer%2Caps%2C178&sr=8-17&xpid=I5ZfVzNglTKqM)
+amazon.com (https://www.amazon.com/Practice-Transmit-Keyboard-Display-Electronic/dp/B0H2S6C5HZ/ref=sr_1_17?crid=28W7KOC5VN8AR&dib_tag=se&keywords=Odorkie+cw+keyer&qid=1798249666&sprefix=odorkie+cw+keyer%2Caps%2C178&sr=8-17&xpid=I5ZfVzNglTKqM)
+
+	
+	
+
+	
+Odorkle CW Keyer Practice Keyboard OLED Display USB Interface Morse Trainer (https://www.amazon.com/Odorkle-Practice-Keyboard-Display-Interface/dp/B0GWQV76Y8/ref=sr_1_1?crid=1CVPBMKD79G1N&dib_tag=se&keywords=Odorkle+CW+practice&qid=1798249958&sprefix=odorkle+cw+practice%2Caps%2C159&sr=8-1)
+amazon.com (https://www.amazon.com/Odorkle-Practice-Keyboard-Display-Interface/dp/B0GWQV76Y8/ref=sr_1_1?crid=1CVPBMKD79G1N&dib_tag=se&keywords=Odorkle+CW+practice&qid=1798249958&sprefix=odorkle+cw+practice%2Caps%2C159&sr=8-1)
+
+	
+	
+
+Mike KO6AOL showing his portable backpack ready station.
+
+Mike KD6AOL pointing to the mAT-705 Antenna Tuner. Notice the ferite toroids & battery.
+
+Mike WD6E and Jimmy KK6TTL having fun with a new Keysight Oscilloscope.
+
+Here’s the Keysight oscilloscope with lots of features built in. 
+
+Dale W6EDT setup his Rigol Spectrum analyzer to sniff the room RF. Span 3.2 GHz, Center frequency 1.6 GHz. The four peaks are: unknown, cell, cell, and wifi.
+
+Patti AD6OH and Brian NJ6N talking about ham radio. 
+
+SOARA Saturday 2027 Schedule Under Development
+
+Ideas for themes
+Fritzing 
+CYD Marauder
+Ham Clock
+Platform IO
+Arduino R4 hamshield
+CYD WiFi demo
+MeshCore
+Nanovna
+TinySA
+Kitbuilding
+Satellite 
+Solid craft
+Lora APRS
+MeshCore
+Ham radio websites, Utah SDR, reverse beacon
+CW generator
+AI Claude demos, ham radio
+
+Preliminary
+
+1/16/2027 
+Murray Center
+Meshcore, APRS, and demos
+CYD projects (cheap yellow display)
+NanoVNA Dipstick
+2/20/2027 
+Murray Center
+Slot Antennas, NanoVNA, & demos
+3/20/2027
+Murray Center
+CW generators, practice, tools to learn CW or make improvements
+Demos
+4/17/2027
+Murray Center
+AI and Ham Radio
+5/15/2027
+Murray Center
+Demos
+6/19/2027
+Murray Center
+Demos
+7/17/2027
+Gilleran Park
+Demos
+8/21/2027
+Gilleran Park
+HF Demos
+9/18/2027
+Gilleran Park
+HF Demos, Emergency Power & Stations
+10/16/2027
+Gilleran Park
+Demos
+11/20/2027
+Gilleran Park
+Demos
+12/18/2027
+Murray Center
+Demos
+
+Please report any issued to Ed, WA6ED.
+
+73,
+Ed WA6ED
